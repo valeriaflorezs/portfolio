@@ -26,7 +26,7 @@
     "También lidero Singularity, el grupo estudiantil de Ciencia de Datos e IA de Uninorte, donde impulsamos proyectos que democratizan el conocimiento en STEM.": "I also lead Singularity, Uninorte's Data Science and AI student group, where we drive projects that democratize STEM knowledge.",
     "¿Buscas automatizar la inteligencia de negocios de tu empresa o colaborar en proyectos de contenido tech?": "Looking to automate your company's business intelligence or collaborate on tech content projects?",
     "Escríbeme.": "Write to me.",
-    "Valeria F. Sarmiento sonriendo": "Valeria F. Sarmiento smiling",
+    "Valeria F. Sarmiento sonriendo junto a una ventana": "Valeria F. Sarmiento smiling by a window",
     "Barranquilla ✦ Colombia": "Barranquilla ✦ Colombia",
     "Data Science & IA": "Data Science & AI",
     "Tutoriales, proyectos en Python, R y SQL, y visualizaciones en Power BI.": "Tutorials, projects in Python, R and SQL, and Power BI visualizations.",

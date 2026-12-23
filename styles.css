@@ -110,7 +110,8 @@ em { font-family: var(--serif); font-style: italic; font-weight: 400; }
 .idcard { position: relative; width: min(78vw, 300px); margin-top: -6px; perspective: 1400px; outline: none; cursor: pointer; }
 .flip-in { position: relative; display: grid; height: 100%; transform-style: preserve-3d; transition: transform .8s cubic-bezier(.3,.9,.3,1); }
 .face { grid-area: 1 / 1; position: relative; overflow: hidden; display: flex; flex-direction: column; padding: 22px 20px 16px; border-radius: 22px; backface-visibility: hidden; -webkit-backface-visibility: hidden; box-shadow: 0 30px 70px rgba(0,0,0,.4); }
-.face.front { background: #fff; color: var(--fg); box-shadow: 0 30px 70px rgba(0,0,0,.4), 0 0 0 1px rgba(255,255,255,.4) inset; }
+/* La tarjeta es blanca en ambos temas: sus textos usan siempre los colores del modo claro. */
+.face.front { --fg: #1b1636; --muted: #5f5a78; background: #fff; color: var(--fg); box-shadow: 0 30px 70px rgba(0,0,0,.4), 0 0 0 1px rgba(255,255,255,.4) inset; }
 .face.back { transform: rotateY(180deg); justify-content: center; align-items: center; text-align: center; gap: 14px; color: var(--gold); background: radial-gradient(120% 100% at 50% 0%, #4a3a96, var(--deep)); border: 2px solid var(--lav); }
 .face.front::after { content: ""; position: absolute; inset: 0; background: linear-gradient(115deg, transparent 35%, rgba(165,148,241,.22) 50%, transparent 65%); transform: translateX(-120%); animation: sheen 6s ease-in-out infinite; pointer-events: none; }
 .idcard:focus-visible .flip-in, .idcard:focus-within .flip-in, .idcard.flipped .flip-in { transform: rotateY(180deg); }
