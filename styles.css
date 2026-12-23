@@ -125,7 +125,7 @@ em { font-family: var(--serif); font-style: italic; font-weight: 400; }
 .flip-hint { color: var(--violet); }
 @keyframes sheen { 0%, 55% { transform: translateX(-120%); } 85%, 100% { transform: translateX(120%); } }
 @keyframes swing { from { transform: rotate(-4.5deg); } to { transform: rotate(4.5deg); } }
-.photo { position: relative; width: 100%; aspect-ratio: 1; max-height: 210px; border-radius: 16px; overflow: hidden; background: linear-gradient(145deg, var(--lav), var(--primary)); display: grid; place-items: center; }
+.photo { position: relative; width: 100%; aspect-ratio: 3 / 4; border-radius: 16px; overflow: hidden; background: linear-gradient(145deg, var(--lav), var(--primary)); display: grid; place-items: center; }
 .photo span { font-size: 64px; font-weight: 600; letter-spacing: -.04em; color: var(--gold); }
 .photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 .id-name { margin-top: 14px; font-size: 22px; font-weight: 600; letter-spacing: -.02em; line-height: 1.15; }
@@ -464,9 +464,8 @@ section > .tl.cards { grid-template-columns: repeat(auto-fit, minmax(min(100%, 2
   .hub-link { min-height: 0; padding: clamp(10px, 1.6vh, 16px) 18px; }
   .hub-link.primary { grid-column: span 2; }
   .lanyard { align-self: stretch; }
-  .idcard { flex: 1 1 auto; width: 100%; }
-  .face.front .photo { flex: 1 1 auto; aspect-ratio: auto; max-height: none; min-height: 140px; }
-  .face.front .photo img { object-position: 50% 20%; }
+  /* El ancho sale del alto de la pantalla: así la foto (3:4) cabe completa, sin recorte. */
+  .idcard { flex: none; width: min(100%, max(230px, 68svh - 200px)); }
   .face.front .id-name { font-size: clamp(20px, 2vw, 28px); }
   .strap { height: clamp(24px, 5vh, 60px); }
 }
