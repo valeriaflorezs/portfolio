@@ -17,7 +17,7 @@ Sitio estático (HTML + CSS + JS, sin build) que combina portafolio y "Linktree"
 - `motion.js` aporta el movimiento al estilo de dataconale.com: scroll suave con [Lenis](https://github.com/darkroomengineering/lenis) (MIT, copia local en `assets/lenis.min.js`), títulos con máscara, píldora deslizante en el menú, tarjeta colgante con péndulo y Logros fijado en pantallas anchas.
 
 ## Publicar en GitHub Pages
-Settings → Pages → Deploy from a branch → `main` / root. El sitio queda en `https://valeriaflorezs.github.io/portfolio/`.
+Settings → Pages → Deploy from a branch → `main` / root. El sitio queda en `https://portfolio.valeriaflorezs.work/`.
 
 ## Local
 `python3 -m http.server 8000` y abre http://localhost:8000

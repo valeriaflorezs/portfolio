@@ -4,7 +4,7 @@
 
 Personal portfolio and link hub (a "Linktree"-style page) built as a static site with HTML, CSS and JavaScript, with no build step. The site itself switches between Spanish and English.
 
-**Live site:** <https://valeriaflorezs.github.io/portfolio/>
+**Live site:** <https://portfolio.valeriaflorezs.work/>
 
 ## Features
 
